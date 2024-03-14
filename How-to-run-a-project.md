@@ -3,6 +3,8 @@
 `Make sure you have the necessary libraries and environments for execution.`
 [What is the project built on?](https://github.com/Ch-Tima/WebBeautyBook/wiki/What-is-the-project-built-on%3F)
 
+### In my project, '_AzureSecrets_' is often used for storing keys. Below are the places where you need to either delete code or insert your token for the project to function correctly.
+
   >  remove this code if you have not configured Azure. '[Program.cs](https://github.com/Ch-Tima/WebBeautyBook/blob/b1d31a6deca5d5fa6e3a8d1fde75662b64b2efd6/WebBeautyBook/Program.cs#L12)'
 ```c#
 //Azure
