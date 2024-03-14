@@ -1,6 +1,7 @@
 - ### Visual Studio
 
-`Attention!`
+`Make sure you have the necessary libraries and environments for execution.`
+[What is the project built on?](https://github.com/Ch-Tima/WebBeautyBook/wiki/What-is-the-project-built-on%3F)
 
   >  remove this code if you have not configured Azure. '[Program.cs](https://github.com/Ch-Tima/WebBeautyBook/blob/b1d31a6deca5d5fa6e3a8d1fde75662b64b2efd6/WebBeautyBook/Program.cs#L12)'
 ```c#
