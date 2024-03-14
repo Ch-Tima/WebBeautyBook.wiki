@@ -1,1 +1,1 @@
-Welcome to the WebBeautyBook wiki!
+## Welcome to the WebBeautyBook wiki!
