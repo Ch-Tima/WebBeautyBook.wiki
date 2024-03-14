@@ -25,6 +25,8 @@ BeautyBook provides clients with instant access to thousands of services that me
 - **Microsoft Azure**: Cloud platform.
 - **SendGrid**: Service for quick message sending.
 
+[What is the project built on?](https://github.com/Ch-Tima/WebBeautyBook/wiki/What-is-the-project-built-on%3F)
+
 ## Project Architecture
 
 The project is built on a multi-layered architecture:
