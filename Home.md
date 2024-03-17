@@ -47,3 +47,6 @@ I have successfully integrated the SendGrid service for quick message sending. I
 ## How to run a project:
   - [Visual Studio](https://github.com/Ch-Tima/WebBeautyBook/wiki/How-to-run-a-project#visual-studio)
 
+## API 
+_You can view the real-time API here, [swagger](https://appwebbeautybook.azurewebsites.net/swagger/index.html)._
+
